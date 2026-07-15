@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy · VouchPick</title>
+    <meta name="description" content="VouchPick Privacy Policy." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">✓</span>
+        VouchPick
+      </a>
+
+      <nav class="links" aria-label="Legal">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+      </nav>
+
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: July 14, 2026</p>
+
+      <div class="card">
+        <p>
+          VouchPick (“we”, “the app”) is a free Reddit Devvit application. This
+          policy explains what data the app stores and how deletion works. It is
+          not legal advice.
+        </p>
+      </div>
+
+      <h2>1. Who this applies to</h2>
+      <p>
+        This policy covers people who install or use VouchPick inside Reddit
+        communities where the app is installed (including playtest and public
+        subreddits such as r/VouchPick).
+      </p>
+
+      <h2>2. What we store</h2>
+      <p>
+        The app stores only game and runtime data needed to operate VouchPick
+        inside Reddit’s Devvit platform (Redis and related Devvit services):
+      </p>
+      <ul>
+        <li>Reddit user, post, and community identifiers</li>
+        <li>Cached username and avatar URL (for display)</li>
+        <li>Forecast content you create and related moderation fields</li>
+        <li>
+          Locks, optional confidence, scores, reputation, streaks, titles, and
+          leaderboard entries
+        </li>
+        <li>Report details submitted through the in-app Report action</li>
+        <li>Locale, onboarding, and idempotency markers</li>
+      </ul>
+      <p>
+        We do not collect passwords, email addresses, payment details, phone
+        numbers, contacts, or external advertising profiles. The app does not
+        use a separate analytics or marketing backend outside Devvit.
+      </p>
+
+      <h2>3. How data is used</h2>
+      <p>Data is used only to:</p>
+      <ul>
+        <li>Run forecasts, scoring, reveals, and leaderboards</li>
+        <li>Show your profile stats and titles inside the app</li>
+        <li>Support moderation (reports, void/purge of harmful content)</li>
+        <li>Honor deletion and GDPR purge requests</li>
+      </ul>
+      <p>
+        We do not sell, rent, or export user data outside the Devvit app
+        runtime.
+      </p>
+
+      <h2>4. Blind mode</h2>
+      <p>
+        On Blind forecasts, other players’ answer values are not returned before
+        reveal. Realtime updates share lock counts, not individual picks.
+      </p>
+
+      <h2>5. Deletion</h2>
+      <ul>
+        <li>
+          If a forecast post is deleted on Reddit, related forecast data and
+          indexes are purged.
+        </li>
+        <li>
+          If you delete your Reddit account, an hourly sweep looks up known users
+          and purges data for accounts Reddit no longer resolves.
+        </li>
+        <li>
+          Moderators can run an immediate
+          <strong>Purge deleted user (GDPR)</strong> action for a Reddit user id
+          (<code>t2_…</code>.
+        </li>
+      </ul>
+      <p>
+        Purge removes locks, reports, profile/stats, categories, titles, caches,
+        and related leaderboard entries for that user.
+      </p>
+
+      <h2>6. Children</h2>
+      <p>
+        VouchPick is intended for Reddit users who may use Reddit under Reddit’s
+        own terms and age requirements. Do not use the app if you are not
+        permitted to use Reddit.
+      </p>
+
+      <h2>7. Contact / support</h2>
+      <p>
+        For forecast content issues, use the in-app <strong>Report</strong>
+        action. For app support, contact the moderators of
+        <a href="https://www.reddit.com/r/VouchPick/">r/VouchPick</a> via
+        Modmail.
+      </p>
+
+      <footer>
+        Independent Devvit app. Not affiliated with or endorsed by Reddit, Inc.
+      </footer>
+    </main>
+  </body>
+</html>
